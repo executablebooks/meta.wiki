@@ -12,3 +12,8 @@ A place to keep track of other tools that assist publishing along with code.
 ## Python language
 
 * [ipypublish](https://ipypublish.readthedocs.io/en/develop/)
+
+### Sphinx
+
+* [sphinxcontrib-jupyter](https://github.com/QuantEcon/sphinxcontrib-jupyter)
+* [jupinx](https://github.com/QuantEcon/jupinx)
