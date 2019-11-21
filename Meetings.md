@@ -79,6 +79,8 @@ Here are a few of the main goals of Jupyter Book:
   features of Jupyter Notebooks (e.g. HTML outputs or cell metadata features)
 * Optimize for maintainability by others - AKA, try to keep the complexity of the tool itself down. Leverage
   other open source tools as much as possible (e.g. nbconvert for notebook execution, jupytext for text->notebook conversion).
+  I think the Python module for Jupyter Book is probably only about 1,000 - 2,000 lines of code. The bulk of it
+  is in CSS and Javascript files.
 * Follow best-practices in document layout and design - I'm not a designer, so I tried to riff off of other best-practices
   in document visualization. I drew heavily [from the Edward Tufte CSS guide](https://edwardtufte.github.io/tufte-css/).
 * Run as an open project - this means putting a lot of effort into creating contribution guides, to inviting
