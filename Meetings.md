@@ -29,9 +29,8 @@ python.quantecon.org
 - Build multiple kinds of notebooks - some that include tests, others that are meant for readers to download w/o tests
 - Use Dask for paralellizing the build system
 
-## QIIME
+## [An Introduction to Applied Bioinformatics](http://readIAB.org) (IAB)
 
-- Intro to applied bioinformatics
 - Lectures were originally in ipython notebooks, posted to github
 - Over time, looked more "like a book"
 - This made it more inconvenient to write and keep track of
@@ -39,16 +38,16 @@ python.quantecon.org
 - Decided to convert all the source content to markdown
     - Used the `ipymd` project for this
     - Did all the editing in markdown, and viewed the notebooks through a Jupyter interface
-    - Allows you to quickly jump back and forth between a markdown file and a notebook because there's a two-way sync between them
+    - Allows you to quickly jump back and forth between a markdown file and a notebook because there's still a just single source file (the markdown file)
 - Multiple outputs types from markdown
     - Static HTML
     - Notebooks (e.g. added links to Binder automatically)
-- Build system
-    - Not generally meant for public consumption
-    - Mostly just built around the QIIME book use-case
+- Build system ([build-iab](https://github.com/applied-bioinformatics/build-iab))
+    - Not meant for public consumption, just for build and deployment of IAB
+    - Mostly just built around the IAB book use-case
     - Think a good approach might be to scrape out useful pieces from this build system
     - One step of the content markdown -> markdown with extra HTMl for cross refs etc -> jupyter notebooks -> html
-- Editing buttons are a cool feature
+- Editing buttons are a cool feature (demo video [here](https://www.youtube.com/watch?v=s9-aZrX5CY8))
     - Edit links - take you to the markdown representation of the notebook inside the GitHub repository for the file in the "edit" window and make a pull request if they wish.
     - lots of students will make edits to the books as they're reading by clicking the "edit" button
     - Students get participation points etc if you make PRs against the book
@@ -58,7 +57,7 @@ python.quantecon.org
     - They use this to generate cross-references, document headers, etc
     - Have `<link src='hash' />` syntax for linking to things
     - Also use the syntax tree to determine section numbers etc
-- Weren't really interested in producing PDFs
+- We are **very** interested in producing PDFs, but haven't got around to this functionality. This feature is ultimately what drove us to approach Sloan about this project. 
 
 ## Jupyter Book
 
