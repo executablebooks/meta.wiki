@@ -6,28 +6,29 @@ A place to keep notes etc from meetings that we have
 
 Organically grew over time.
 
-python.quantecon.org
+Project: jupinx.quantecon.org
+Example: python.quantecon.org
 
-- integrated testing, PDFs, etc
+- html, integrated testing, PDFs, etc
 - end product is still missing some things but in general pretty happy with the result
 - Basic features
-    - Everything is text-based and version controlled and this is crucial
+    - Everything is text-based (RST) and version controlled and this is crucial
 - limitations of the system
     - Everything is based on text source files, which means that there are many intermediate steps to explore and debug the code. E.g. rST -> notebook -> explore and run cells -> back to rST -> re-execute all of it.
     - Often you then edit the notebook and you've accidentally edited an intermediate file.
-    - There are lots edge-cases that have been coded into the build system (execution, testing, etc weren't imagined at the start but were built in later)
-    - Full clean build takes a long time, so how can we more efficiently manage the execution process? How can we only execute code once and then produce multiple kinds of outputs?
-- Thought about the book as a documentation project at first which is why they started w/ Sphinx
-- Wanted more theming and customization, and also wanted to be able to provide all of the final content as Jupyter Notebooks
+    - There are lots edge-cases that have been coded into the build system (execution, testing, etc weren't imagined at the start but were built in later). Planning major refactor for Nov - Jan 2020.
+    - Full clean build takes a long time (due to code execution), so how can we more efficiently manage the execution process? How can we only execute code once and then produce multiple kinds of outputs?
+- Project started with sphinx as it supported a wide range of scientific inputs including math and code support etc.
+- Overt time wanted more theming and customization, and also wanted to be able to provide all of the final content in Jupyter Notebook format.
     - That led to sphinxcontrib-jupyter
-- QuantEcon is:
+- QuantEcon publishing relies on:
     - sphinxcontrib-jupyter
-    - jupinx - A CLI to manage sphinxcontrib-jupyter and customize it. Relatively new, primarily a means of more easily customizing sphinx.
-        - Uses Sphinx for the building, cacheing, etc
-- Once they had the notebook format as outputs, they started using them more for the execution itself
-- Parts of their build system parse the notebooks for relative links / references / etc and replace them with web locations.
-- Build multiple kinds of notebooks - some that include tests, others that are meant for readers to download w/o tests
-- Use Dask for paralellizing the build system
+    - jupinx - A CLI to manage sphinxcontrib-jupyter with consistent interface. Relatively new, primarily a means of more easily configuring sphinx for scientific type publishing projects.
+        - Uses Sphinx for the building, caching, etc and sphinxcontrib-jupyter for jupyter work
+- Once they had the notebook format as static outputs, they started using them more as an execution layer itself and removed static elements from rST files.
+- (Example Feature: support for download notebooks) build system can update links in the notebooks for relative links / references / etc and replace them with web locations so download notebooks include images and figures from the parent website.
+- System can build multiple kinds of notebooks - some that include tests, others that are meant for readers to download w/o tests. 
+- Used Dask for paralellizing the build system at the notebook level.
 
 ## [An Introduction to Applied Bioinformatics](http://readIAB.org) (IAB)
 
