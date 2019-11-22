@@ -6,8 +6,9 @@ A place to keep notes etc from meetings that we have
 
 Organically grew over time.
 
-Project: jupinx.quantecon.org
-Example: python.quantecon.org
+Project: https://jupinx.quantecon.org
+
+Example: https://python.quantecon.org
 
 - html, integrated testing, PDFs, etc
 - end product is still missing some things but in general pretty happy with the result
@@ -33,12 +34,12 @@ Example: python.quantecon.org
 ### Pros
 
 - Supports a wide range of scientific writing requirements and is able to support:
-  - python.quantecon.org
-  - julia.quantecon.org
-  - datascience.quantecon.org
+  - https://python.quantecon.org
+  - https://julia.quantecon.org
+  - https://datascience.quantecon.org
 - can support `html`, `pdf` outputs
-- can provide site generation style assistants through the inclusion of execution statistics and download notebooks that offer remote (rather than local) images. 
-
+- can provide site generation style assistance through the inclusion of execution statistics and download notebooks that offer remote (rather than local) images. 
+- provides execution support of all embedded code.
 
 ### Cons
 
