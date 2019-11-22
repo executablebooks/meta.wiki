@@ -10,3 +10,12 @@ A list of resources for `markdown`
 A useful survey of math syntax in markdown
 
 1. https://github.com/cben/mathdown/wiki/math-in-markdown
+
+## Resources for Specific Markdown Syntax
+
+### Commonmark (v0.29)
+
+One official markdown specification is provided by [Commonmark](https://commonmark.org/).
+
+1. [specification](https://spec.commonmark.org/0.29/)
+2. [reference implementation](https://github.com/commonmark/commonmark-spec)
