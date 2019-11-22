@@ -30,6 +30,24 @@ Example: python.quantecon.org
 - System can build multiple kinds of notebooks - some that include tests, others that are meant for readers to download w/o tests. 
 - Used Dask for paralellizing the build system at the notebook level.
 
+### Pros
+
+- Supports a wide range of scientific writing requirements and is able to support:
+  - python.quantecon.org
+  - julia.quantecon.org
+  - datascience.quantecon.org
+- can support `html`, `pdf` outputs
+- can provide site generation style assistants through the inclusion of execution statistics and download notebooks that offer remote (rather than local) images. 
+
+
+### Cons
+
+- editing content workflow needs to be improved as the current iterative style doesn't work very well. 
+- `nbconvert` templates require a high degree of technical skills to assemble
+- current execution approach is not optimal and takes a long time to compile the projects
+- some users don't like RST
+- code base needs a refactor to remove `path` dependent workflows and design the `translators` and `builders`
+
 ## [An Introduction to Applied Bioinformatics](http://readIAB.org) (IAB)
 
 - Lectures were originally IPython notebooks that were stored on GitHub.
