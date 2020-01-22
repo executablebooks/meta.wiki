@@ -37,3 +37,4 @@ The following are as documented in the proposal.
   * Decisions to build new tech should be done after a review of other options as well as pros/cons of each.
 * Design for a future with volunteer or under-resourced developers. The technology should be easy for motivated newcomers to read, understand, and modify/improve. This might mean *not* making the "technically best solution" so that we can take an approach that is simpler to wrap one's head around.
 * Minimize the total number of lines of code we need to maintain. 
+* Users should not need to know anything about the underlying build system that is used. They should be able to use this tool without ever hearing of "Sphinx" or "Hugo" etc. It should "just work" with their content files, a configuration file, and a command-line tool.
