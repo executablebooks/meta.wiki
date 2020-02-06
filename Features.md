@@ -32,6 +32,7 @@
 ## Web Platform
 
 | Feature Description           | Supported     |
+| ----------------------------- |:-------------:|
 | Downloadable Notebooks        |              |
 | Links to Source for community-based editing |  |
 | Collapsible Code-blocks |   |
