@@ -3,8 +3,7 @@ Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-
 | Elements                 | Links   | Ipynb representation  |
 |--------------------------|---------|--------------------------------|
 | **Structural Elements**  
-| document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |    {
- "cells": [ ] }                           |
+| document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |    `{"cells": [ ] }`                           |
 | section                  |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#section), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |                               |
 | topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |                            |
 | sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |                          |
