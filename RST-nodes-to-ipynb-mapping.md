@@ -1,11 +1,5 @@
 Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-jupyter)
 
- ```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-```          
-
 | Elements                 | Links   | Ipynb representation  |
 |--------------------------|---------|--------------------------------|
 | **Structural Elements**  
