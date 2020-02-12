@@ -1,35 +1,40 @@
-Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-jupyter)
+Nodes from docutils
+
+NOTE:-
+
+* `pass through` means passing the syntax of rst for that node over to the markdown for representation.
+* `No direct mapping` means that there is no exclusive syntax of that node in rst which can be passed on or mapped to markdown
 
 | Elements                 | Links   | Ipynb representation  |
 |--------------------------|---------|--------------------------------|
 | **Structural Elements**  
 | document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |    `{"cells": [ ] }`                           |
 | section                  |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#section), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |    Every section starts with a title and in a new cell, Example:- `"source": ["## Competitive Equilibrium with Distorting Taxes\n ..... "]`                         |
-| topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |    No direct mapping    |
+| topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |   pass through `.. topic:: Title \n Body.`    |
 | sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  No direct mapping, creates a new cell                        |
 | **Structural Subelements** |       |                                |
 | title                    |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#title), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      | One or more `#`, Example:-`"# Title"`                            |
 | subtitle                 |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#subtitle), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |   Creates a new cell starting from subtitle and with one heading level lower then title and is preceded by the title cell. Example:- `"source": ["## Subtitle\n ... "]`                    |
-| decoration               |     [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#decoration), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)    |   No direct mapping  |
-| docinfo                  |  [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#docinfo), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)       | As a definition list `<dt>` for ipynb target in `sphinxcontrib-jupyter`                             |
-| transition               |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#transition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |  No direct mapping
+| decoration               |     [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#decoration), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)    |   No direct mapping. container for header, footer elements  |
+| docinfo                  |  [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#docinfo), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)       |    No direct mapping                    |
+| transition               |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#transition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |  pass through `--------`, behaviour analogous to `<hr/>` in html
 | **Bibliographic Elements** |       |                                |
-| address                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#address), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | code><br> import numpy as np, <br> import scipy as sp, <br> import scipy.linalg as la, <br> import quantecon as qe <br></code
-| author                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#author), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `Author` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| authors                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#authors), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `Authors` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| contact                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#contact), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `contact` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| copyright                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#copyright), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `copyright` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| date                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#date), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `date` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| organization               | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#organization), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `organization` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| revision                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#revision), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `revision` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| status                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#status), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `status` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
-| version                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#version), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `version` key implemented as `dt` and value implemented as `dd` in `sphinxcontrib-jupyter`
+| address                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#address), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Address: 123 Example Ave. Example, EX` |
+| author                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#author), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Author: J. Random Hacker`
+| authors                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#authors), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Authors: J. Random Hacker; Jane Doe`
+| contact                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#contact), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Contact: jrh@example.com`
+| copyright                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#copyright), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Copyright: This document has been placed in the public domain.`
+| date                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#date), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Date: 2002-08-20`
+| organization               | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#organization), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Organization: Humankind`
+| revision                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#revision), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Revision: b`
+| status                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#status), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Status: Work In Progress`
+| version                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#version), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through `:Version: 1`
 | **Decorative Elements** |          |                                |
 | footer                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#footer), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | No direct mapping
-| header                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#header), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | No direct mapping
+| header                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#header), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through. `.. header:: This space for rent.`
 | **Body Elements** |
 | **Simple Body Elements**
-| comment                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#comment), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | No direct mapping
+| comment                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#comment), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `< comment >`
 | doctest_block              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#doctest-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | Triple nested block quote because of the syntax 
 | image                      | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#image), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | `![]()` as markdown or html `img` tag which gives more formatting control
 | literal_block              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#literal-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | code cell
