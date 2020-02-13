@@ -41,7 +41,7 @@ NOTE:-
 | math_block                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#math-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | "$$ ... $$" or can also render [MathJax subset of Tex and LaTeX](https://docs.mathjax.org/en/latest/input/tex/)
 | paragraph                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#paragraph), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | Rendered as simple text, no extra syntax
 | pending                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#pending), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | No direct mapping
-| raw                        | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#raw), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | 
+| raw                        | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#raw), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | pass through. `.. raw:: html`
 | rubric                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#rubric), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | 
 | substitution_definition    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#substitution-definition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | 
 | target                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#target), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | 
